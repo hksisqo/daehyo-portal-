@@ -27,31 +27,22 @@ td,th{border:0;color:var(--ink)}th{background:#f0f2f6}tbody tr:nth-child(even){b
 #login .brand-logo{max-width:260px;margin:0 auto 24px}
 dialog::backdrop{background:#151b3055}
 @media(max-width:650px){header{padding:14px;border-radius:0 0 16px 16px}nav{padding:12px;gap:8px}nav button{min-height:62px;border-radius:12px}main{padding:4px 12px 16px}.panel{padding:14px;border-radius:16px;margin-bottom:12px}}
-/* DAEHYO monochrome */
+/* DAEHYO selective monochrome accents */
 :root{--brand:#111;--canvas:#e9e9eb;--ink:#111;--secondary:#555}
 body{font-size:16px;background:var(--canvas);color:#111}
-header{background:white;color:#111}header b{font-size:24px}
+header b{font-size:24px}
 nav button,nav button.active{background:#111;color:white;font-size:19px;font-weight:700;min-height:86px}
-nav button.active{background:#383838;box-shadow:inset 0 -4px #aaa}
-main .panel,main .review-card,dialog{background:#111;color:white;border:0}
-main .panel h1,main .panel h2,main .panel h3,main .panel h4,main .panel strong,main .panel b,main .panel .entry,main .panel .review-link,dialog h2,dialog h3,dialog strong,dialog b{color:white}
-main .panel small,main .panel .muted,main .panel .sales-state,dialog small,dialog .muted{color:#ccc}
+nav button.active{background:#383838}
 h2{font-size:24px}h3{font-size:20px}
-main .panel button,dialog button{background:#333;color:white}
-main .panel button.primary,main .panel button.active,dialog button.primary{background:white;color:#111}
-main .panel .manual-tile,main .panel .sales-metric,main .panel .sales-empty,main .panel .day{background:#292929;color:white}
-main .panel .manual-tile{font-size:18px}main .panel .manual-tile svg{color:white}
-main .panel .manual-tile.selected{background:#555;color:white}
-main .panel .calendar-event{background:#444;color:white}
-main .panel td,main .panel th,dialog td,dialog th{color:white;background:transparent}
-main .panel th,dialog th{background:#333}
-main .panel tbody tr:nth-child(even),dialog tbody tr:nth-child(even){background:#222}
-main .panel a,dialog a{color:white}
-main .panel input,main .panel select,main .panel textarea,dialog input,dialog select,dialog textarea{background:#f5f5f5;color:#111}
+button.primary,.primary,.manual-tile.selected{background:#111;color:white}
+.manual-tile svg{color:#111}.manual-tile.selected svg{color:white}
+.manual-tile{font-size:18px}
+.calendar-event{background:#e5e5e5;color:#111}
+.today{outline:2px solid #111}
 .stats strong{font-size:34px}.review-card strong{font-size:20px}.entry{font-size:13px}
-#login{background:white;color:#111}#login h2{color:#111}#login .primary{background:#111;color:white;font-size:18px}
-button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #999}
-@media(max-width:650px){body{font-size:15px}nav button,nav button.active{font-size:15px;min-height:68px}h2{font-size:21px}h3{font-size:18px}.stats strong{font-size:29px}main .panel .manual-tile{font-size:15px}.entry{font-size:12px}}
+#login .primary{background:#111;color:white;font-size:18px}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #777}
+@media(max-width:650px){body{font-size:15px}nav button,nav button.active{font-size:15px;min-height:68px}h2{font-size:21px}h3{font-size:18px}.stats strong{font-size:29px}.manual-tile{font-size:15px}.entry{font-size:12px}}
 /* Desktop persistent workspace sidebar */
 @media(min-width:901px){
 #app{display:grid;grid-template-columns:244px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:100vh;align-items:start}
